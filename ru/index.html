@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — TanchikiNet</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --card: #f9fafb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --fg: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #1f2937;
+        --accent: #60a5fa;
+        --card: #111827;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    nav {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    nav a:hover { text-decoration: underline; }
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 0;
+    }
+    .summary {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0 1.75rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin: 1.75rem 0 0.5rem;
+    }
+    p, li { margin: 0.5rem 0; }
+    ul { padding-left: 1.25rem; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Политика конфиденциальности TanchikiNet</h1>
+      <nav aria-label="Язык">
+        <a href="../" hreflang="en">English</a> &middot; <strong>Русский</strong>
+      </nav>
+    </header>
+
+    <p class="updated"><strong>Дата обновления:</strong> 2026-12-30</p>
+
+    <p>
+      TanchikiNet — это сетевой Xray-совместимый клиент формата «собственный сервер / собственная конфигурация»
+      (bring-your-own-server / bring-your-own-configuration). Мы уважаем вашу конфиденциальность и создали
+      TanchikiNet так, чтобы приложение работало без учётных записей, телеметрии и сбора данных.
+      TanchikiNet не предоставляет, не встраивает, не размещает и не продаёт VPN-серверы, прокси-серверы или подписки.
+    </p>
+
+    <div class="summary">
+      <strong>Кратко:</strong> Мы не собираем, не храним и не передаём персональные данные, аналитику использования,
+      отчёты о сбоях, IP-адреса или историю сетевой активности.
+    </div>
+
+    <h2>Какие данные мы собираем</h2>
+    <p>
+      <strong>Мы не собираем, не храним, не продаём и не передаём никакие персональные данные, аналитику, диагностику,
+      телеметрию сбоев, IP-адреса, DNS-запросы или историю посещений.</strong>
+      Для работы TanchikiNet не требуются регистрация, вход в систему или учётная запись.
+    </p>
+
+    <h2>Локальное хранение на устройстве</h2>
+    <p>
+      Конфигурации серверов, ссылки подписок, правила маршрутизации и настройки приложения, которые вы вводите или
+      импортируете вручную, хранятся исключительно локально на вашем устройстве и используются только для работы
+      приложения. TanchikiNet не управляет удалёнными серверами от вашего имени и не синхронизирует ваши конфигурации
+      с серверами разработчика.
+    </p>
+
+    <h2>Разрешения</h2>
+    <ul>
+      <li>
+        <strong>Сетевое расширение / VPN (Network Extension):</strong> используется исключительно для установки
+        локального сетевого туннеля к серверной конфигурации, которую вы явно указали.
+      </li>
+      <li>
+        <strong>Камера и медиатека (необязательно):</strong> используются исключительно на устройстве, только когда вы
+        выбираете сканирование или импорт QR-кода для добавления конфигурации сервера или ссылки подписки. Изображения
+        никуда не отправляются и не сохраняются.
+      </li>
+    </ul>
+
+    <h2>Сторонние сервисы</h2>
+    <p>
+      Когда вы подключаетесь к серверу или обновляете указанную вами ссылку подписки, сетевой трафик направляется
+      напрямую к заданным вами узлам. Эти сторонние узлы управляются независимо и регулируются политиками
+      конфиденциальности их операторов.
+    </p>
+
+    <h2>Конфиденциальность детей</h2>
+    <p>
+      TanchikiNet не собирает осознанно персональные данные каких-либо пользователей, включая детей младше 13 лет.
+    </p>
+
+    <h2>Изменения политики</h2>
+    <p>
+      Мы можем периодически обновлять настоящую Политику конфиденциальности. Все обновления публикуются по этому же
+      URL с указанием новой даты обновления.
+    </p>
+
+    <h2>Контакты</h2>
+    <p>
+      Если у вас есть вопросы по данной Политике конфиденциальности, свяжитесь с нами по адресу
+      <a href="mailto:Wolfyyy.Kisser@gmail.com">Wolfyyy.Kisser@gmail.com</a>.
+    </p>
+
+    <footer>
+      TanchikiNet &mdash; Автономный сетевой клиент для пользовательских конфигураций
+    </footer>
+  </main>
+</body>
+</html>
